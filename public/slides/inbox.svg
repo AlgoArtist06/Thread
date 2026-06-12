@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#26573F"/>
+      <stop offset="1" stop-color="#143027"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F4EF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F6F4EF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- email card behind (top) -->
+  <g opacity="0.5">
+    <rect x="150" y="240" width="300" height="74" rx="14" fill="url(#card)" stroke="#F6F4EF" stroke-opacity="0.14"/>
+    <circle cx="190" cy="277" r="14" fill="#F6F4EF" fill-opacity="0.16"/>
+    <rect x="218" y="262" width="130" height="9" rx="4.5" fill="#F6F4EF" fill-opacity="0.32"/>
+    <rect x="218" y="282" width="180" height="8" rx="4" fill="#F6F4EF" fill-opacity="0.16"/>
+  </g>
+
+  <!-- highlighted email card (middle) -->
+  <g>
+    <rect x="130" y="338" width="340" height="86" rx="16" fill="url(#card)" stroke="#F6F4EF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="174" cy="381" r="17" fill="#F6F4EF" fill-opacity="0.2"/>
+    <path d="M167 381l5 5 9-10" stroke="#F6F4EF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="206" y="362" width="150" height="10" rx="5" fill="#F6F4EF" fill-opacity="0.7"/>
+    <rect x="206" y="386" width="210" height="9" rx="4.5" fill="#F6F4EF" fill-opacity="0.3"/>
+    <!-- archived pill -->
+    <rect x="356" y="318" width="132" height="40" rx="20" fill="#143027" stroke="#D9A95F" stroke-opacity="0.7"/>
+    <circle cx="380" cy="338" r="9" fill="#D9A95F"/>
+    <path d="M376 338l3 3 5.5-6" stroke="#143027" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="398" y="333" width="70" height="10" rx="5" fill="#F6F4EF" fill-opacity="0.6"/>
+  </g>
+
+  <!-- email card behind (bottom) -->
+  <g opacity="0.5">
+    <rect x="150" y="448" width="300" height="74" rx="14" fill="url(#card)" stroke="#F6F4EF" stroke-opacity="0.14"/>
+    <circle cx="190" cy="485" r="14" fill="#F6F4EF" fill-opacity="0.16"/>
+    <rect x="218" y="470" width="110" height="9" rx="4.5" fill="#F6F4EF" fill-opacity="0.32"/>
+    <rect x="218" y="490" width="160" height="8" rx="4" fill="#F6F4EF" fill-opacity="0.16"/>
+  </g>
+
+  <!-- inbox zero badge -->
+  <g>
+    <circle cx="300" cy="610" r="34" fill="#F6F4EF" fill-opacity="0.08" stroke="#F6F4EF" stroke-opacity="0.3"/>
+    <path d="M285 610l10 10 20-22" stroke="#D9A95F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

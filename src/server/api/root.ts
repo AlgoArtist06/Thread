@@ -1,0 +1,33 @@
+import { accountRouter } from "~/server/api/routers/account";
+import { aiRouter } from "~/server/api/routers/ai";
+import { calendarRouter } from "~/server/api/routers/calendar";
+import { chatRouter } from "~/server/api/routers/chat";
+import { mailRouter } from "~/server/api/routers/mail";
+import { notificationsRouter } from "~/server/api/routers/notifications";
+import { createCallerFactory, createTRPCRouter } from "~/server/api/trpc";
+
+/**
+ * This is the primary router for your server.
+ *
+ * All routers added in /api/routers should be manually added here.
+ */
+export const appRouter = createTRPCRouter({
+  account: accountRouter,
+  ai: aiRouter,
+  calendar: calendarRouter,
+  chat: chatRouter,
+  mail: mailRouter,
+  notifications: notificationsRouter,
+});
+
+// export type definition of API
+export type AppRouter = typeof appRouter;
+
+/**
+ * Create a server-side caller for the tRPC API.
+ * @example
+ * const trpc = createCaller(createContext);
+ * const res = await trpc.post.all();
+ *       ^? Post[]
+ */
+export const createCaller = createCallerFactory(appRouter);

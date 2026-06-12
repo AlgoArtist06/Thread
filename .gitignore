@@ -1,0 +1,41 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production build
+/build
+
+# typescript
+*.tsbuildinfo
+
+# testing
+/coverage
+
+# environment — never commit secrets; .env.example is the only exception
+.env
+.env.*
+!.env.example
+
+# vercel
+.vercel
+
+# drizzle local artifacts (migrations are intentionally committed)
+drizzle/*.snapshot.json
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# os / editor
+.DS_Store
+*.pem
+.idea/
+.vscode/settings.json

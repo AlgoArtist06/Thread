@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
+
+  /*
+   * Palette — warm editorial neutrals with a more visible steel-blue accent.
+   * The blue is intentionally stronger than before while remaining mature
+   * and understated. No purple tones, no neon saturation.
+   */
+  --color-paper: #f7f6f3;
+  --color-paper-deep: #f1eee8;
+  --color-surface: #ffffff;
+  --color-hover: #ece8e1;
+
+  --color-ink: #1f1f1d;
+  --color-ink-soft: #57554e;
+  --color-ink-faint: #8c887d;
+
+  --color-line: #ddd7cc;
+  --color-line-strong: #c9c2b4;
+
+  /* More visible blue */
+  --color-accent: #4f6fa3;
+  --color-accent-deep: #3f5d8d;
+  --color-accent-tint: #dce6f7;
+
+  --color-clay: #a05c2c;
+  --color-clay-tint: #f6ead9;
+
+  --color-error: #a3382c;
+  --color-error-tint: #f7e8e5;
+}
+
+/*
+ * Dark theme
+ */
+.dark {
+  color-scheme: dark;
+
+  --color-paper: #111315;
+  --color-paper-deep: #151719;
+  --color-surface: #17191c;
+  --color-hover: #202428;
+
+  --color-ink: #f2f1ee;
+  --color-ink-soft: #c6c5c0;
+  --color-ink-faint: #8a8e94;
+
+  --color-line: #2a2e33;
+  --color-line-strong: #363b42;
+
+  /* Brighter blue for dark mode */
+  --color-accent: #8ea7d4;
+  --color-accent-deep: #a3b8df;
+  --color-accent-tint: #1b2436;
+
+  --color-clay: #c28a2c;
+  --color-clay-tint: #29200f;
+
+  --color-error: #b85a5a;
+  --color-error-tint: #2a1818;
+}
+
+@keyframes fadeup {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dense app chrome: thin, quiet scrollbars that match the palette. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--color-line-strong);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::selection {
+  background: var(--color-accent-tint);
+  color: var(--color-accent-deep);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+
+/*
+ * Text fields show focus through their (or their parent's) border.
+ */
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: none;
+}

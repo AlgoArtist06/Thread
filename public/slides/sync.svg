@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="800" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#112A21"/>
+      <stop offset="1" stop-color="#26573F"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F4EF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F6F4EF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- envelope tile -->
+  <g>
+    <rect x="120" y="250" width="150" height="150" rx="24" fill="url(#card)" stroke="#F6F4EF" stroke-opacity="0.22"/>
+    <rect x="155" y="295" width="80" height="58" rx="10" fill="none" stroke="#F6F4EF" stroke-width="2.5"/>
+    <path d="M155 302l40 28 40-28" stroke="#F6F4EF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- calendar tile -->
+  <g>
+    <rect x="330" y="420" width="150" height="150" rx="24" fill="url(#card)" stroke="#F6F4EF" stroke-opacity="0.22"/>
+    <rect x="363" y="462" width="84" height="72" rx="10" fill="none" stroke="#F6F4EF" stroke-width="2.5"/>
+    <path d="M363 484h84" stroke="#F6F4EF" stroke-width="2.5"/>
+    <path d="M385 454v14M425 454v14" stroke="#F6F4EF" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="398" y="498" width="22" height="16" rx="4" fill="#D9A95F"/>
+  </g>
+
+  <!-- connecting path -->
+  <path d="M270 325 C 360 325, 330 495, 330 495" stroke="#D9A95F" stroke-opacity="0.8" stroke-width="2.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+
+  <!-- spark -->
+  <g>
+    <circle cx="318" cy="392" r="26" fill="#112A21" stroke="#D9A95F" stroke-opacity="0.7"/>
+    <path d="M318 380v24M306 392h24M310 384l16 16M326 384l-16 16" stroke="#D9A95F" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+  </g>
+
+  <!-- quiet accents -->
+  <circle cx="200" cy="500" r="4" fill="#F6F4EF" fill-opacity="0.4"/>
+  <circle cx="430" cy="320" r="4" fill="#F6F4EF" fill-opacity="0.4"/>
+  <circle cx="160" cy="610" r="3" fill="#D9A95F" fill-opacity="0.5"/>
+  <circle cx="460" cy="240" r="3" fill="#F6F4EF" fill-opacity="0.3"/>
+</svg>
